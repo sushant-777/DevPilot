@@ -99,12 +99,6 @@ Expand a question to see how DevPilot handles it.
 | [Search and chat](backend/src/main/java/devPilot/backend/services/ai/) | Spring AI, OpenAI embeddings and chat models |
 | [Storage](docker-compose.yml) | PostgreSQL, pgvector, Docker Compose |
 
-## What I'd do next
-
-- [ ] Reindex only files that changed.
-- [ ] Track line ranges in citations and test them against the original files.
-- [ ] Try reranking search results on larger repositories.
-
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/sushant-777/DevPilot/issues/new) or [browse existing issues](https://github.com/sushant-777/DevPilot/issues).
